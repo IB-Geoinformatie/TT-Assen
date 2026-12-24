@@ -1,10 +1,10 @@
-<?xml version='1.0' encoding='utf-8'?>
-<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns1="http://www.inkscape.org/namespaces/inkscape" xmlns:ns2="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="64" height="64" viewBox="0 0 100 100" version="1.1" id="svg1" ns1:version="1.4.4 (dcaf3e7, 2026-05-05)" ns2:docname="routenummer.svg">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ns1="http://www.inkscape.org/namespaces/inkscape" xmlns:ns2="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="64" height="64" viewBox="0 0 100 100" version="1.1" id="svg1" ns1:version="1.4.4 (dcaf3e7, 2026-05-05)" ns2:docname="routenummer.svg">
   <ns2:namedview id="namedview1" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" ns1:showpageshadow="2" ns1:pageopacity="0.0" ns1:pagecheckerboard="0" ns1:deskcolor="#d1d1d1" ns1:document-units="mm" ns1:zoom="0.68862935" ns1:cx="143.03776" ns1:cy="311.48832" ns1:window-width="1600" ns1:window-height="811" ns1:window-x="1911" ns1:window-y="-9" ns1:window-maximized="1" ns1:current-layer="layer1" />
-  <ns0:defs id="defs1" />
-  <ns0:g ns1:label="Laag 1" ns1:groupmode="layer" id="layer1" transform="translate(-67.238022,-96.822769)">
-    <ns0:path id="path1" style="stroke-width:0.327918" d="m 167.23802,146.82277 a 50,50 0 0 1 -50,50 50,50 0 0 1 -49.999998,-50 50,50 0 0 1 49.999998,-50.000001 50,50 0 0 1 50,50.000001 z" />
-    <ns0:path id="path1-8" style="fill:#ffffff;stroke-width:0.295127" d="m 162.23802,146.82277 a 45,45 0 0 1 -45,45 45,45 0 0 1 -44.999998,-45 45,45 0 0 1 44.999998,-45 45,45 0 0 1 45,45 z" />
-    <ns0:path id="path1-1" style="fill:#338000;stroke-width:0.262335" d="m 157.23802,146.82277 a 40,40 0 0 1 -40,40 40,40 0 0 1 -39.999998,-40 40,40 0 0 1 39.999998,-40 40,40 0 0 1 40,40 z" />
-  </ns0:g>
-</ns0:svg>
+  <defs id="defs1" />
+  <g ns1:label="Laag 1" ns1:groupmode="layer" id="layer1" transform="translate(-67.238022,-96.822769)">
+    <path id="path1" style="stroke-width:0.327918" d="m 167.23802,146.82277 a 50,50 0 0 1 -50,50 50,50 0 0 1 -49.999998,-50 50,50 0 0 1 49.999998,-50.000001 50,50 0 0 1 50,50.000001 z" />
+    <path id="path1-8" style="fill:#ffffff;stroke-width:0.295127" d="m 162.23802,146.82277 a 45,45 0 0 1 -45,45 45,45 0 0 1 -44.999998,-45 45,45 0 0 1 44.999998,-45 45,45 0 0 1 45,45 z" />
+    <path id="path1-1" style="fill:#338000;stroke-width:0.262335" d="m 157.23802,146.82277 a 40,40 0 0 1 -40,40 40,40 0 0 1 -39.999998,-40 40,40 0 0 1 39.999998,-40 40,40 0 0 1 40,40 z" />
+  </g>
+</svg>
