@@ -101,7 +101,7 @@ Overzicht van de gestandaardiseerde SVG-symbolen en Styled Layer Descriptor (SLD
 | [parkeren_en_vervoer_punten.sld](sld/parkeren_en_vervoer_punten.sld) | *Voeg hier eventueel een toelichting toe* |
 | [parkeren_en_vervoer_vlakken.sld](sld/parkeren_en_vervoer_vlakken.sld) | *Voeg hier eventueel een toelichting toe* |
 | [rescue_wegdeel.sld](sld/rescue_wegdeel.sld) | *Voeg hier eventueel een toelichting toe* |
-| [rescueborden_tt.sld](sld/rescueborden_tt.sld) | *Voeg hier eventueel een toelichting toe* |
+| [rescueborden_tt.sld](sld/rescueborden_tt.sld) | Koppeling naar figuur Rescueborden |
 | [routes_lijnen.sld](sld/routes_lijnen.sld) | *Voeg hier eventueel een toelichting toe* |
 | [securityzone.sld](sld/securityzone.sld) | *Voeg hier eventueel een toelichting toe* |
 | [tekst_drips_punten.sld](sld/tekst_drips_punten.sld) | *Voeg hier eventueel een toelichting toe* |
