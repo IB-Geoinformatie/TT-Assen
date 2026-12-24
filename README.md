@@ -3,8 +3,8 @@
 Overzicht van de gestandaardiseerde SVG-symbolen en Styled Layer Descriptor (SLD) bestanden voor het TT-Circuit Assen, geschikt voor GeoServer en QGIS.
 
 **Mappenstructuur:**
-* [`svg/`](svg/) â€“ Bevat alle vector-symbolen.
-* [`sld/`](sld/) â€“ Bevat de Styled Layer Descriptor (XML) bestanden.
+* [`svg/`](svg/)  Bevat alle vector-symbolen.
+* [`sld/`](sld/)  Bevat de Styled Layer Descriptor (XML) bestanden.
 
 ## Inhoudsopgave
 * [Overzicht Symbolen & SLD's](#overzicht-symbolen--slds)
