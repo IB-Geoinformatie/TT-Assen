@@ -1,4 +1,4 @@
-# TT-Assen â€“ GIS Symbolen & Stijlbestanden
+# TT-Assen GIS Symbolen & Stijlbestanden
 
 Overzicht van de gestandaardiseerde SVG-symbolen en Styled Layer Descriptor (SLD) bestanden voor het TT-Circuit Assen, geschikt voor GeoServer en QGIS.
 
