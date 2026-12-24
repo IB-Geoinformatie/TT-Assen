@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 100 100" version="1.1" id="svg1">
+  <ns0:defs id="defs1" />
+  <ns0:g id="layer1" transform="translate(-55,-98.5)">
+    <ns0:path id="path1" style="stroke-width:0.262442" d="m 155,148.5 a 50,50 0 0 1 -50,50 50,50 0 0 1 -50,-50 50,50 0 0 1 50,-50 50,50 0 0 1 50,50 z" />
+    <ns0:path id="path1-4" style="fill:#ffffff;stroke-width:0.236197" d="m 150,148.5 a 45,45 0 0 1 -45,45 45,45 0 0 1 -45,-45 45,45 0 0 1 45,-45 45,45 0 0 1 45,45 z" />
+    <ns0:path id="path1-1" style="fill:#5f005f;stroke-width:0.209954" d="m 145,148.5 a 40,40 0 0 1 -40,40 40,40 0 0 1 -40,-40 40,40 0 0 1 40,-40 40,40 0 0 1 40,40 z" />
+  </ns0:g>
+</ns0:svg>
