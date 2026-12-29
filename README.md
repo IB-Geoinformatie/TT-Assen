@@ -64,7 +64,7 @@ Overzicht van de gestandaardiseerde SVG-symbolen en Styled Layer Descriptor (SLD
 | <img src="svg/evenement_activiteit.svg" width="64" height="64"> | **evenement activiteit** | `evenement_activiteit.svg` | *Geen directe SLD* |
 | <img src="svg/heliplaats.svg" width="64" height="64"> | **heliplaats** | `heliplaats.svg` | *Geen directe SLD* |
 | <img src="svg/horeca.svg" width="64" height="64"> | **horeca** | `horeca.svg` | *Geen directe SLD* |
-| <img src="svg/loopbrug3.svg" width="64" height="64"> | **loopbrug3** | `loopbrug3.svg` | *Geen directe SLD* |
+| <img src="svg/loopbrug.svg" width="64" height="64"> | **loopbrug** | `loopbrug.svg` | *Geen directe SLD* |
 | <img src="svg/ns-station.svg" width="64" height="64"> | **ns station** | `ns-station.svg` | *Geen directe SLD* |
 | <img src="svg/parkeren.svg" width="64" height="64"> | **parkeren** | `parkeren.svg` | *Geen directe SLD* |
 | <img src="svg/politie.svg" width="64" height="64"> | **politie** | `politie.svg` | *Geen directe SLD* |
